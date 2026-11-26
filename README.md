@@ -1,5 +1,8 @@
 # excsv-golang
 
+> [!IMPORTANT]
+> **This repository is read-only and no longer maintained.** ExCSV continues as [Text Tables](https://texttables.dev) (`.txtab`), and its Go implementation now lives in **[boligolov/txtab-golang](https://github.com/boligolov/txtab-golang)**. Text Tables is a new format, not a newer version of ExCSV: its tools do not read `.excsv` files.
+
 **Website:** [excsv.dev](https://excsv.dev)
 
 Go reference implementation of **excsv-cli** — a command-line tool and library for [ExCSV](https://github.com/boligolov/excsv) v0.6 (Extended CSV).
